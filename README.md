@@ -1,5 +1,7 @@
 # TechNara
 
+An electronics storefront with a React frontend and ASP.NET Core API.
+
 ## Project layout
 
 - `frontend/` - React + Vite frontend
