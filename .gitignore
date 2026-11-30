@@ -1,0 +1,20 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+**/node_modules/
+**/bin/
+**/obj/
+**/dist/
+**/dist-ssr/
+*.log
+
+# IDE and operating system files
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
